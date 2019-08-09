@@ -1,4 +1,4 @@
-1. 正面情緒 
+1. 正面情緒 (to one's great + N)
 * to one’s surprise/amazement
 * 令某人驚訝/驚奇的是… 
 * to one’s satisfaction
