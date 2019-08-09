@@ -10,7 +10,7 @@
 * to one’s excitement
 * 令某人興奮的是… 
 
-1. 負面情緒 
+2. 負面情緒 
 * To one’s shock/astonishment
 * 令某人震驚的是… 
 * to one’s disappointment/dismay
