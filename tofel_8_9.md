@@ -32,7 +32,7 @@
 * I've never seen her worried or anxious in any way - she's so laid-back.
 我從未見她著過急——她總是這樣不慌不忙的。
 
-
+4. a large amount of + U 大量 = a great deal of ... 
 
 
 
