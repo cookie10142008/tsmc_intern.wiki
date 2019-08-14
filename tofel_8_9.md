@@ -38,5 +38,13 @@
 * She **got a good deal** (= paid a low price)**on** her new house.
 她買新房子時撿了個大便宜。
 
+6. deal a blow to sb/sth = deal sb/sth a blow 使（計劃或希望）破滅；使受挫，使失敗
+The latest trade figures have dealt a severe blow to hopes of an early economic recovery.
+最新的貿易數據徹底粉碎了經濟早日復甦的希望。
+
+
+
+
+
 
 
