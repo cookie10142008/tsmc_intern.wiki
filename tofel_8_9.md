@@ -39,12 +39,24 @@
 她買新房子時撿了個大便宜。
 
 6. deal a blow to sb/sth = deal sb/sth a blow 使（計劃或希望）破滅；使受挫，使失敗
-The latest trade figures have dealt a severe blow to hopes of an early economic recovery.
+* The latest trade figures have dealt a severe blow to hopes of an early economic recovery.
 最新的貿易數據徹底粉碎了經濟早日復甦的希望。
 
+7.  blow up at sb. 勃然大怒、暴怒 = rage at (v./n.)
+* My dad blew up (at me) when he saw the bill. 我爸爸看到帳單後（對我）大發雷霆。
+* He raged at (= spoke angrily to) us for forgetting to order a replacement. 我們忘了訂購替換件，他對我們大發雷霆。
+* Her sudden towering rages were terrifying.
+* 她突然暴跳如雷，很嚇人。
+* I was frightened because I had never seen him in such a rage before.
+* 以前從未見他如此狂怒，我被嚇壞了。
 
-
-
+8. rage 激烈進行/肆虐
+* The storm raged outside.
+* 屋外暴風雨大作。
+* A flu epidemic is raging in/through local schools.
+* 一場流感在當地各學校肆虐。
+* The argument rages on (= continues strongly).
+* 正在進行激烈的爭論。
 
 
 
