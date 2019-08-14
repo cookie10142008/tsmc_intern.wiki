@@ -28,7 +28,9 @@
 * to one’s embarrassment
 * 令某人困窘/尷尬的是… 
 
-
+3. laid-back 輕鬆的，悠閒的，不著急的
+* I've never seen her worried or anxious in any way - she's so laid-back.
+我從未見她著過急——她總是這樣不慌不忙的。
 
 
 
