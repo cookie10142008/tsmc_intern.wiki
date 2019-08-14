@@ -34,7 +34,9 @@
 
 4. a large amount of + U 大量 = a great deal of ... 
 
-
+5. got a good deal (= paid a low price) on... 撿到便宜
+* She **got a good deal** (= paid a low price)** on** her new house.
+她買新房子時撿了個大便宜。
 
 
 
