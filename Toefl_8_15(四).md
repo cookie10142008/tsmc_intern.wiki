@@ -88,7 +88,7 @@ contemplate 盤算、思考...
 * It's too awful/horrific/dangerous to contemplate.
 * 這件事太糟糕／可怕／危險，簡直不敢想。
 
-
+* Given the fact that = if 假如...
 
 
 
