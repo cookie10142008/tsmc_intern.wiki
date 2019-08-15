@@ -59,9 +59,9 @@ plain 不好看的、相貌平平的
 * 假使她像平凡的珍妮，她就不會成為大眾的焦點。
 
 plain 清楚的，明顯的 = obvious and clear to understand
-I **made it quite plain (that)** (= explained clearly that) I wasn't interested. 我直截了當地表示我不感興趣。
-It's quite plain that they don't want to speak to us.很明顯，他們不想和我們說話。
-The reason is perfectly plain.原因很清楚。
+* I **made it quite plain (that)** (= explained clearly that) I wasn't interested. 我直截了當地表示我不感興趣。
+* It's quite plain that they don't want to speak to us.很明顯，他們不想和我們說話。
+* The reason is perfectly plain.原因很清楚。
 
 * turn one's back on someone 完全不理會sb.
 * <-> get on someone's back = be on sb's back 對某人嘮嘮叨叨
