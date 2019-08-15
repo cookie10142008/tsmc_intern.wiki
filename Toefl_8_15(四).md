@@ -21,7 +21,7 @@
 * e.g. The students really look up to their teacher.這些學生真的很尊敬他們的老師。
 
 * Look down on sb. 輕視 = contempt(n.) = not worthy of respect
-I **feel** nothing but **contempt for** cheating. 我對作弊十分蔑視
+* I **feel** nothing but **contempt for** cheating. 我對作弊十分蔑視
 * => feel nothing but... 只感到..../十分感到....
 
 * chill out 徹底放鬆；冷靜；鎮靜 (relax completely)
@@ -33,20 +33,24 @@ I **feel** nothing but **contempt for** cheating. 我對作弊十分蔑視
 ***
 * 「做…是值得的」：It pays ( paid ) to 動詞原形
 * 「做…是值得的」：It is (was) worthwhile + to 動詞原形 / Ving 
+
 * 「值得 / 價值…」：be worth + N / Ving / 數字 
-for all one is worth〈盡力地，拼命地〉
+* Kenting National Park is worth visiting.
+* Kenting National Park is worth a visit.
+* for all one is worth〈盡力地，拼命地〉
 * He studied for all he was worth. 他拼命學習〈用功〉
+
 * 「值得 …」：be worthy of + N，當中of 為介係詞，故後方需搭配名詞。 
 * lead a worthy life 過著有意義的生活 
 
+* Tom loves bragging. He isn't worthy of your trust. Tom 愛吹牛。他不值得信任。
+* brag about sth. 吹噓某事
+* brag about how much money he earns
 
 「做…是值得的」：It pays ( paid ) to 動詞原形 
 * It pays to work hard because nothing comes easy. Behind every success are endless hours of plain hard work.
 * It is worthwhile to work hard because nothing comes easy.
 * It is worthwhile working hard because nothing comes easy. 努力是值得的。因為天下沒有不勞而獲的事。每個成功的背後都是數不盡的辛苦付出。
-
-* 「值得 / 價值…」：be worth + N / Ving / 數字 
-for all one is worth〈盡力地，拼命地〉
 
 plain 樸素的；不加修飾的；簡單的
 * She wore a plain black dress. 她穿著一件樸素的黑色連身裙。
