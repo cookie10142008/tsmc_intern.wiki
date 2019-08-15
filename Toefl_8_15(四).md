@@ -20,9 +20,18 @@
 * e.g. I’ve always looked up to my younger brother.我一直都很敬佩我弟弟。
 * e.g. The students really look up to their teacher.這些學生真的很尊敬他們的老師。
 
-* Look down on sb. 輕視 = contempt(n.) = not worthy of respect
+* Look down on sb. 輕視 =  feel contempt for someone = not worthy of respect
 * I **feel** nothing but **contempt for** cheating. 我對作弊十分蔑視
 * => feel nothing but... 只感到..../十分感到....
+
+contempt(輕視 n.)
+* At school she **had complete contempt for** all her teachers.
+* 在學校讀書時她對所有老師都不屑一顧。
+* You should **treat those remarks with the contempt** that they deserve.
+* 你理應對那些話不屑一顧。
+* sb be beneath contempt sb 讓人感到不齒 
+* She's **beneath contempt** (= I **have no respect for** her)!
+* 她為人所不齒！
 
 * chill out 徹底放鬆；冷靜；鎮靜 (relax completely)
 * I'm just chilling out in front of the TV.
@@ -71,7 +80,13 @@ plain 清楚的，明顯的 = obvious and clear to understand
 * <-> get on someone's back = be on sb's back 對某人嘮嘮叨叨
 * e.g. Helen **is always on my back to** make me pick up my clothes when I leave them lying around the house.每次我把衣服隨便扔的時候，海倫總是嘮嘮叨叨，讓我把它們揀起來
 
-
+contemplate 盤算、思考...
+* I'm contemplating going abroad for a year.
+* 我打算出國一年。
+* They were contemplating a move to California.
+* 他們打算搬到加利福尼亞去。
+* It's too awful/horrific/dangerous to contemplate.
+* 這件事太糟糕／可怕／危險，簡直不敢想。
 
 
 
