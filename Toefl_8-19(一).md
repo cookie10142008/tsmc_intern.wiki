@@ -4,3 +4,4 @@
 * collective responsibility/leadership 共同責任／集體領導
 2. outperform 勝過
 * The company has consistently outperformed its rivals this season. 這一季，這家公司的表現一直優於競爭對手。
+3. tend to = be prone to = be inclined to + Ving 傾向/易於../容易常常...
