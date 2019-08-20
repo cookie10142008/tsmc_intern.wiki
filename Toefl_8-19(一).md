@@ -20,8 +20,10 @@
 * There are five times as many men here as women. (here 也可放句尾)
 * = The number of men here is five times greater than that (=the number) of women.
 
-
-
+8. under no circumstances 無論如何絕不....
+* I will under no circumstances attend the makeup test.
+* = Under no circumstances wiil I attend the makeup test.
+* Under no circumstances will I ever go back there again!（无论如何，我都绝不再回去了。
 
 
 
