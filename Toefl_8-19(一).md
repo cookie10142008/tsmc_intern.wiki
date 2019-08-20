@@ -6,4 +6,23 @@
 * The company has consistently outperformed its rivals this season. 這一季，這家公司的表現一直優於競爭對手。
 3. tend to = be prone to = be inclined to + Ving 傾向/易於../容易常常...
 4. be in breach of sth = breach 違反...(law/rule)
-5. 
+5. tenfold 十倍
+* a tenfold increase
+* Membership grew more than tenfold this year.
+6. literacy 知識/識字能力
+* Computer literacy 電腦技能知識
+7. 三種倍數用法
+* 中國是台灣的幾百倍大.
+* China is hundreds of times **as big as** Taiwan.
+* = China is hundreds of times **bigger than** Taiwan.
+* = China is hundreds of times **the size of** Taiwan.
+* 這裡的男性人數是女性的五倍
+* There are five times as many men here as women. (here 也可放句尾)
+* = The number of men here is five times greater than that (=the number) of women.
+
+
+
+
+
+
+
