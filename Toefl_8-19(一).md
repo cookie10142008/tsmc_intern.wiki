@@ -26,6 +26,12 @@
 * Under no circumstances will I ever go back there again!（无论如何，我都绝不再回去了。
 9. make a trade-off between 做平衡/取捨
 * she'd had to make a trade-off between her job and her family. 她必須平衡好工作和家庭。
+10. overwhelm 擊敗
+* Government troops have overwhelmed the rebels and seized control of the capital. 政府軍已擊敗了叛亂者，控制了首都。
+* overwhelm 充滿強烈情感
+* They **were overwhelmed with/by** grief when their baby died. 嬰兒夭折時他們悲痛欲絕。
+* I **was overwhelmed by** all the flowers and letters of support I received. 收到這些鮮花和支持者的來信令我激動得不知所措。
 
 
 
+11. 
