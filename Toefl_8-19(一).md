@@ -24,7 +24,8 @@
 * I will under no circumstances attend the makeup test.
 * = Under no circumstances wiil I attend the makeup test.
 * Under no circumstances will I ever go back there again!（无论如何，我都绝不再回去了。
-
+9. make a trade-off between 做平衡/取捨
+* she'd had to make a trade-off between her job and her family. 她必須平衡好工作和家庭。
 
 
 
