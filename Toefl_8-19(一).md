@@ -34,7 +34,10 @@
 * overwhelm 淹沒
 * If water overwhelms a place, it covers it suddenly and completely.
 
-11. 
+11. most important of all, 最重要的是...
+12. consistently 始終如一的
+* consistently outperform its rivals 
+
 
 
 
