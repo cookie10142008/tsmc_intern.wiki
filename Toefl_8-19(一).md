@@ -31,7 +31,13 @@
 * overwhelm 充滿強烈情感
 * They **were overwhelmed with/by** grief when their baby died. 嬰兒夭折時他們悲痛欲絕。
 * I **was overwhelmed by** all the flowers and letters of support I received. 收到這些鮮花和支持者的來信令我激動得不知所措。
-
-
+* overwhelm 淹沒
+* If water overwhelms a place, it covers it suddenly and completely.
 
 11. 
+
+
+
+
+
+
