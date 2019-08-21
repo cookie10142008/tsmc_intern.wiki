@@ -37,8 +37,10 @@
 11. most important of all, 最重要的是...
 12. consistently 始終如一的
 * consistently outperform its rivals 
-
-
+13. spontaneous 自發的/不由自主的/自然的
+* He made a spontaneous offer of help. 他自願提供幫助。
+* Hearing the joke, we burst into spontaneous laughter. 聽到笑話，我們不由自主地大笑起來。
+* She's such a spontaneous, lively woman.她是個爲人率直、充滿活力的女子。
 
 
 
