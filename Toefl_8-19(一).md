@@ -41,6 +41,25 @@
 * He made a spontaneous offer of help. 他自願提供幫助。
 * Hearing the joke, we burst into spontaneous laughter. 聽到笑話，我們不由自主地大笑起來。
 * She's such a spontaneous, lively woman.她是個爲人率直、充滿活力的女子。
+14. harsh 嚴厲的
+* harsh criticism 嚴厲的批評
+* the punishment was rather harsh for such a minor offence 對這樣的小錯，這種懲罰太嚴酷了。
+* harsh 刺眼的/刺耳的
+* harsh chemicals/lighting 過於刺激的化學品／刺眼的光線
+15. superficial 膚淺的
+* I only have a superficial (= slight) knowledge of French. 我對法語只是略知皮毛。
+* superficial 表面的
+* superficial damage 表面損傷
+* The driver only received superficial injuries/cuts/wounds. 司機只受了點皮外傷。
+* There are superficial similarities between the two cars, but really they're very different in terms of performance.
+這兩輛汽車表面上雖然相似，但事實上它們的性能相差甚遠。
+16. breath 透氣
+* This material doesn't breathe very well. (這個材質不是很透氣。) 
+* This breathing fabric is perfect for summer. (這種透氣的布料很適合夏天。)
+17. fabric 布料/ 結構
+*Unhappiness was woven into the natural fabric of people's lives. 苦惱憂愁原是人們日常生活的一部分。
+* the fabric of society 社會結構
+
 
 
 
