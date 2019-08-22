@@ -60,7 +60,7 @@
 *Unhappiness was woven into the natural fabric of people's lives. 苦惱憂愁原是人們日常生活的一部分。
 * the fabric of society 社會結構
 18.  launched plenty of interstellar expeditions 發動了多次星際間的探索
-
+19. his views diverged from hers. 意見分歧
 
 
 
