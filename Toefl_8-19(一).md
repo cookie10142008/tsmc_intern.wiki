@@ -61,7 +61,7 @@
 * the fabric of society 社會結構
 18.  launched plenty of interstellar expeditions 發動了多次星際間的探索
 19. his views diverged from hers. 意見分歧
-
+20. elicit/trigger 誘發 our parental instincts 
 
 
 
