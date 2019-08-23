@@ -61,7 +61,14 @@
 * the fabric of society 社會結構
 18.  launched plenty of interstellar expeditions 發動了多次星際間的探索
 19. his views diverged from hers. 意見分歧
-20. elicit/trigger 誘發 our parental instincts 
+20. elicit/ trigger/ inspire 誘發,激發 our parental instincts 
+21. evoke 喚起(記憶)/引起
+* That old movie evoked memories of my childhood
+* 
 
+22. influential 具有影響力的
+* well-known influential singer
 
+23. firm 堅定的
+* answered the question in a firm voice. 用堅定的口吻回答問題
 
